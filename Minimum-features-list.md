@@ -16,6 +16,8 @@ QuEST - https://github.com/QuEST-Kit/QuEST/blob/master/QuEST/src/QuEST.c#L181
 
 PyQuest - https://github.com/rrmeister/pyQuEST/blob/develop/pyquest/unitaries.pyx#L497-L509
 
+Qulacs (IBM Gates) - https://github.com/CQCL/pytket-qulacs/blob/main/pytket/extensions/qulacs/qulacs_convert.py#L39
+
 ### State vector
 QuEST - https://github.com/QuEST-Kit/QuEST/blob/master/QuEST/src/QuEST.c#L36, https://github.com/QuEST-Kit/QuEST/blob/master/QuEST/include/QuEST.h#L360
 
