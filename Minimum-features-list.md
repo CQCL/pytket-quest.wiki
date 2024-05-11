@@ -3,7 +3,7 @@ Backends - https://tket.quantinuum.com/examples/creating_backends.html
 |Features                 | QuEST              | pyQuEST     |  Comments                     |
 | :---------------------- | :----------------: | :---------: | :----------------------      |
 | 1q Gates                | NOT, Y, Z and etc. | NOT, Y, Z, H, S, T, Rx, Ry, Rz and etc. |   |
-| 2q Gates                | CNOT, SWAP         | ⛔          |                               |
+| 2q Gates                | CNOT, SWAP         | CNOT -> X, SWAP |                               |
 | 3q Gates                | Multicontrolled    | X           |                               |
 | IBM Gates (U1, U2, U3)  |                    |             | ❔                            |
 | State vector            | Qureg              | Register    |                               |
