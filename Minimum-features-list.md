@@ -1,15 +1,15 @@
 Backends - https://tket.quantinuum.com/examples/creating_backends.html
 
-|Features                 | QuEST              | pyQuEST     |  Comments                     |
-| :---------------------- | :----------------: | :---------: | :----------------------      |
+|Features                 | QuEST              | pyQuEST            |  Comments                     |
+| :---------------------- | :----------------: | :----------------: | :----------------------      |
 | 1q Gates                | NOT, Y, Z and etc. | NOT, Y, Z, H, S, T, Rx, Ry, Rz and etc. |   |
-| 2q Gates                | CNOT, SWAP         | CNOT -> X, SWAP | https://github.com/rrmeister/pyQuEST/blob/develop/pyquest/unitaries.pyx#L299             |
-| 3q Gates                | Multicontrolled    | X           |                               |
-| IBM Gates (U1, U2, U3)  |                    |             | ❔                            |
-| State vector            | Qureg              | Register    |                               |
-| Density matrix          | *DensityQureg      | Register    |                               |
-| Shots(sampling)         |       ⛔           |   ⛔       | Qunatum Circuit Sampling or State Vector Sampling https://github.com/rrmeister/pyQuEST/issues/3              |
-| Expectation value       |       ✅          |    ⛔       |                               |
+| 2q Gates                | CNOT, SWAP         | CNOT -> X, SWAP    | https://github.com/rrmeister/pyQuEST/blob/develop/pyquest/unitaries.pyx#L299             |
+| 3q Gates                | Multicontrolled    | X                  |                               |
+| IBM Gates (U1, U2, U3)  |                    |                    | ❔                            |
+| State vector            | Qureg              | Register           |                               |
+| Density matrix          | *DensityQureg      | Register           |                               |
+| Shots(sampling)         |       ⛔           |   ⛔              | Qunatum Circuit Sampling or State Vector Sampling https://github.com/rrmeister/pyQuEST/issues/3                       |
+| Expectation value       |       ✅          |    ⛔              |                               |
 
 ### Gates
 QuEST - https://github.com/QuEST-Kit/QuEST/blob/master/QuEST/src/QuEST.c#L181
