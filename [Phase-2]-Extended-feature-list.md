@@ -1,5 +1,5 @@
-1. Expose additional tools to analyze quantum states such as 'fidelity`, `prob_of_all_outcomes` and etc. in a distributed way.
-2. **Noise model (decoherence)**
+1. Expose additional tools to analyze quantum states such as `fidelity`, `prob_of_all_outcomes` and etc. in a distributed way.
+2. Noise model (decoherence)
 * https://github.com/CQCL/pytket-qiskit/blob/main/pytket/extensions/qiskit/backends/aer.py#L469
 * https://tket.quantinuum.com/user-manual/manual_noise.html
 * https://github.com/rrmeister/pyQuEST/blob/develop/pyquest/core.pyx#L641
