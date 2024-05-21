@@ -11,6 +11,12 @@ Backends - https://tket.quantinuum.com/examples/creating_backends.html
 | Shots(sampling)         |       ⛔           |   ⛔              | ✅ (PragmaSetNumberOfMeasurements, PragmaRepeatedMeasurement)                         |  Qunatum Circuit Sampling or State Vector Sampling https://github.com/rrmeister/pyQuEST/issues/3                       |                               | 
 | Expectation value       |       ✅          |    ⛔              | ✅                           |                                |
 
+***
+### Qubits ordering
+By default tket is using [ILO](https://tket.quantinuum.com/user-manual/manual_backend.html#interpreting-results), means q0 < q1 < q2 < q3 < .... but QuEST is using [DLO](https://tket.quantinuum.com/user-manual/manual_backend.html#interpreting-results), means .... < q2 < q1 < q0 ..... so keep this in mind when converting qunatum circuit from tket to QuEST.
+
+***
+
 ### Gates
 QuEST - https://github.com/QuEST-Kit/QuEST/blob/master/QuEST/src/QuEST.c#L181
 
@@ -34,9 +40,6 @@ PyQuest - https://github.com/rrmeister/pyQuEST/blob/develop/pyquest/core.pyx#L82
 
 qoqo-quest - https://hqsquantumsimulations.github.io/qoqo_examples/circuits/readout.html
 https://github.com/HQSquantumsimulations/qoqo-quest/blob/main/roqoqo-quest/src/interface/mod.rs#L223
-
-### Qubits ordering
-By default tket is using [ILO](https://tket.quantinuum.com/user-manual/manual_backend.html#interpreting-results), means q0 < q1 < q2 < q3 < .... but QuEST is using [DLO](https://tket.quantinuum.com/user-manual/manual_backend.html#interpreting-results), means .... < q2 < q1 < q0 ..... so keep this in mind when converting qunatum circuit from tket to QuEST.
 
 ### Expectation value
 Hamiltonian - https://github.com/QuEST-Kit/QuEST/blob/master/QuEST/src/QuEST.c#L1315
