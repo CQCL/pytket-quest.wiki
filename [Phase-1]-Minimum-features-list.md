@@ -17,13 +17,14 @@ QuEST - https://github.com/QuEST-Kit/QuEST/blob/master/QuEST/src/QuEST.c#L181
 PyQuest - https://github.com/rrmeister/pyQuEST/blob/develop/pyquest/unitaries.pyx#L497-L509
 
 Qulacs (IBM Gates) - https://github.com/CQCL/pytket-qulacs/blob/main/pytket/extensions/qulacs/qulacs_convert.py#L39
+https://github.com/qulacs/qulacs/blob/main/src/cppsim/gate_factory.cpp#L31
 
 ### State vector
 QuEST - https://github.com/QuEST-Kit/QuEST/blob/master/QuEST/src/QuEST.c#L36, https://github.com/QuEST-Kit/QuEST/blob/master/QuEST/include/QuEST.h#L360
 
 PyQuest - https://github.com/rrmeister/pyQuEST/blob/develop/pyquest/core.pyx#L169 and https://github.com/rrmeister/pyQuEST/blob/develop/pyquest/core.pyx#L820
 
-Qoqo-QuEST - https://hqsquantumsimulations.github.io/qoqo_examples/circuits/readout.html
+qoqo-quest - https://hqsquantumsimulations.github.io/qoqo_examples/circuits/readout.html
 https://github.com/HQSquantumsimulations/qoqo-quest/blob/main/roqoqo-quest/src/interface/mod.rs#L220
 
 ### Density Matrix
@@ -31,7 +32,7 @@ QuEST - https://github.com/QuEST-Kit/QuEST/blob/master/QuEST/src/QuEST.c#L50
 
 PyQuest - https://github.com/rrmeister/pyQuEST/blob/develop/pyquest/core.pyx#L820
 
-Qoqo-QuEST - https://hqsquantumsimulations.github.io/qoqo_examples/circuits/readout.html
+qoqo-quest - https://hqsquantumsimulations.github.io/qoqo_examples/circuits/readout.html
 https://github.com/HQSquantumsimulations/qoqo-quest/blob/main/roqoqo-quest/src/interface/mod.rs#L223
 
 ### Qubits ordering
