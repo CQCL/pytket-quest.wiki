@@ -22,3 +22,13 @@
 | CZ                      | Z                  |                                                            |
 | SWAP                    | Swap               |                                                            |
 | -                       | SqrtSwap           | It does not have a direct equivalent in the pytket library |
+
+***
+
+### n qubit gates
+|pytket                   | pyQuEST            | Comments                                                   |
+| :---------------------- | :----------------: | :--------------------------------------------------------: |
+| CnX                     | X                  |                                                            |
+| CnY                     | Y                  |                                                            |
+| CnZ                     | Z                  |                                                            |
+| CSWAP                   | Swap               |                                                            |
