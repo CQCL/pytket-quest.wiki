@@ -15,9 +15,9 @@
 ***
 
 ### 2 qubit gates
-|pytket                   | pyQuEST            |
-| :---------------------- | :----------------: |
-| CX                      | X                  |
-| CZ                      | Z                  |
-| SWAP                    | Swap               |
-| ??                      | SqrtSwap           |
+|pytket                   | pyQuEST            | Comments                                                   |
+| :---------------------- | :----------------: | :--------------------------------------------------------: |
+| CX                      | X                  |                                                            |
+| CZ                      | Z                  |                                                            |
+| SWAP                    | Swap               |                                                            |
+| -                       | SqrtSwap           | It does not have a direct equivalent in the pytket library |
