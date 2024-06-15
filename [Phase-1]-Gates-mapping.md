@@ -1,7 +1,7 @@
 ### 1 qubit gates
 |pytket                   | pyQuEST            |
 | :---------------------- | :----------------: |
-| X                       | NOT, PauliX        |
+| X                       | NOT, X, PauliX     |
 | Y                       | Y, PauliY          |
 | Z                       | Z, PauliZ          |
 | H                       | H, Hadamard        |
@@ -18,6 +18,7 @@
 |pytket                   | pyQuEST            | Comments                                                   |
 | :---------------------- | :----------------: | :--------------------------------------------------------: |
 | CX                      | X                  |                                                            |
+| CY                      | Y                  |                                                            |
 | CZ                      | Z                  |                                                            |
 | SWAP                    | Swap               |                                                            |
 | -                       | SqrtSwap           | It does not have a direct equivalent in the pytket library |
