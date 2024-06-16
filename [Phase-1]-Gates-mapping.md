@@ -47,3 +47,4 @@ PyTket gates - https://tket.quantinuum.com/api-docs/optype.html
 | CnX                     | X                  | NotImplementedError: Multi-controlled Pauli-Y operator not yet supported. |
 | CnY                     | Y                  | NotImplementedError: Multi-controlled Pauli-Y operator not yet supported. |
 | CnZ                     | Z                  |                                                            |
+| CnRy                    | RY                 | NotImplementedError: Multi-controlled y-rotation not yet supported. |
