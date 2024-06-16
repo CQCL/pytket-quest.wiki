@@ -1,3 +1,6 @@
+PyQuEST gates - https://github.com/rrmeister/pyQuEST/blob/develop/pyquest/unitaries.pyx
+PyTket gates - https://tket.quantinuum.com/api-docs/optype.html
+
 ### 1 qubit gates
 |pytket                   | pyQuEST            | Comments                                                   |
 | :---------------------- | :----------------: | :--------------------------------------------------------: |
@@ -22,13 +25,24 @@
 | CZ                      | Z                  |                                                            |
 | SWAP                    | Swap               |                                                            |
 | -                       | SqrtSwap           | It does not have a direct equivalent in the pytket library |
+| CRx                     | RX, RotateX        |                                                            |
+| CRy                     | RY, RotateY        |                                                            |
+| CRz                     | RZ, RotateZ        |                                                            |
+
+***
+
+### 3 qubit gates
+|pytket                   | pyQuEST            | Comments                                                   |
+| :---------------------- | :----------------: | :--------------------------------------------------------: |
+| CCx                     | X                  | NotImplementedError: Multi-controlled Pauli-Y operator not yet supported. |
+| -                       | Y                  | NotImplementedError: Multi-controlled Pauli-Y operator not yet supported. |
+| -                       | Z                  | It does not have a direct equivalent in the pytket library |
 
 ***
 
 ### n qubit gates
 |pytket                   | pyQuEST            | Comments                                                   |
 | :---------------------- | :----------------: | :--------------------------------------------------------: |
-| CnX                     | X                  |                                                            |
-| CnY                     | Y                  |                                                            |
+| CnX                     | X                  | NotImplementedError: Multi-controlled Pauli-Y operator not yet supported. |
+| CnY                     | Y                  | NotImplementedError: Multi-controlled Pauli-Y operator not yet supported. |
 | CnZ                     | Z                  |                                                            |
-| CSWAP                   | Swap               |                                                            |
