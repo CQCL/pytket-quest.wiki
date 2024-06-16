@@ -37,6 +37,7 @@ PyTket gates - https://tket.quantinuum.com/api-docs/optype.html
 | CCx                     | X                  | NotImplementedError: Multi-controlled Pauli-Y operator not yet supported. |
 | -                       | Y                  | NotImplementedError: Multi-controlled Pauli-Y operator not yet supported. |
 | -                       | Z                  | It does not have a direct equivalent in the pytket library |
+| CSWAP                   | Swap               | Different matrices. In progres...                          |
 
 ***
 
