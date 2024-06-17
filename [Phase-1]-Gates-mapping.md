@@ -9,7 +9,9 @@ PyTket gates - https://tket.quantinuum.com/api-docs/optype.html
 | Z                       | Z, PauliZ          |                                                            |
 | H                       | H, Hadamard        |                                                            |
 | S                       | S, SGate           |                                                            |
+| Sdg                     | U                  | https://github.com/rrmeister/pyQuEST/issues/7              |
 | T                       | T, TGate           |                                                            |
+| Tdg                     | U                  | https://github.com/rrmeister/pyQuEST/issues/7              |
 | RX                      | RX, RotateX        |                                                            |
 | RY                      | RY, RotateY        |                                                            |
 | RZ                      | RZ, RotateZ        |                                                            |
@@ -28,16 +30,17 @@ PyTket gates - https://tket.quantinuum.com/api-docs/optype.html
 | CRx                     | RX, RotateX        |                                                            |
 | CRy                     | RY, RotateY        |                                                            |
 | CRz                     | RZ, RotateZ        |                                                            |
+| CH                      | U                  | https://github.com/rrmeister/pyQuEST/issues/7              |
 
 ***
 
 ### 3 qubit gates
 |pytket                   | pyQuEST            | Comments                                                   |
 | :---------------------- | :----------------: | :--------------------------------------------------------: |
-| CCx                     | X                  | NotImplementedError: Multi-controlled Pauli-Y operator not yet supported. |
+| CCx                     | U                  | https://github.com/rrmeister/pyQuEST/issues/7              |
 | -                       | Y                  | NotImplementedError: Multi-controlled Pauli-Y operator not yet supported. |
 | -                       | Z                  | It does not have a direct equivalent in the pytket library |
-| CSWAP                   | Swap               | Different matrices. In progres...                          |
+| CSWAP                   | U                  | https://github.com/rrmeister/pyQuEST/issues/7              |
 
 ***
 
