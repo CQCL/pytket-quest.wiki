@@ -5,6 +5,7 @@ PyTket gates - https://tket.quantinuum.com/api-docs/optype.html
 Additional gates were added based on different sources for circuits:
 * https://en.wikipedia.org/wiki/W_state
 * https://en.wikipedia.org/wiki/Toffoli_gate
+* https://en.wikipedia.org/wiki/Fredkin_gate
 * https://github.com/CQCL/tket_benchmarking/tree/master/active
 * https://arxiv.org/abs/2401.09076
      1. Simulating Heisenberg spin dynamics
