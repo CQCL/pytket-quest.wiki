@@ -1,5 +1,15 @@
 PyQuEST gates - https://github.com/rrmeister/pyQuEST/blob/develop/pyquest/unitaries.pyx
+
 PyTket gates - https://tket.quantinuum.com/api-docs/optype.html
+
+Additional gates were added based on different sources for circuits:
+* https://en.wikipedia.org/wiki/W_state
+* https://en.wikipedia.org/wiki/Toffoli_gate
+* https://github.com/CQCL/tket_benchmarking/tree/master/active
+* https://arxiv.org/abs/2401.09076
+     1. Simulating Heisenberg spin dynamics
+     2. Random quantum circuits
+     3. Quantum Fourier transform circuits
 
 ### 1 qubit gates
 |pytket                   | pyQuEST            | Comments                                                   |
